@@ -1,6 +1,6 @@
 # 👋 Hola! Soy Fernando Heredia
 
-**Analista de Datos**
+**Analista de Datos | Diseñador Industrial**
 
 - 📍 Ubicación: Córdoba, Argentina
 - 📧 Email: fernandohheredia@hotmail.com
@@ -16,15 +16,17 @@ Busco oportunidades como Analista de Datos, aplicando mi experiencia en manufact
 
 ## 🛠️ Stack técnico
 
-•	Lenguaje y Gestión de Entorno: Python | MiniConda | Jupyter Notebook
-•	Procesamiento y Análisis de Datos: Pandas | NumPy 
-•	Visualización de Datos: Matplotlib | Seaborn | Visualización integrada de Pandas
-•	Almacenamiento e Integración: SQLite | Pickle
-•	Metodología y Comunicación de Negocio: Metodología de Discovery | PPT | Power BI
+- Lenguaje y Gestión de Entorno: Python | MiniConda | Jupyter Notebook
+- Procesamiento y Análisis de Datos: Pandas | NumPy 
+- Visualización de Datos: Matplotlib | Seaborn | Visualización integrada de Pandas
+- Almacenamiento e Integración: SQLite | Pickle
+- Metodología y Comunicación de Negocio: Metodología de Discovery | PPT | Power BI
 
 ---
 
 ## 📊 Proyectos destacados
 
-- **Análisis de proceso de estampado**: identificación de drivers de scrap (r=0.68 con desgaste de herramienta)
-- ...
+- **Business Analytics – “Detección de Ineficiencias en Plantas Solares” (Nov 2025 – On going)**
+Data Science for Business – Experiencia académica
+Análisis de datos de dos plantas solares para identificar ineficiencias operativas y determinar si se requiere intervención técnica en campo.
+
