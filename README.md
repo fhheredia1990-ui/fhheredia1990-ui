@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hola! Soy Fernando Heredia
 
-<!--
-**fhheredia1990-ui/fhheredia1990-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Datos**
 
-Here are some ideas to get you started:
+- 📍 Ubicación: Córdoba, Argentina
+- 📧 Email: fernandohheredia@hotmail.com
+- 💼 LinkedIn: [Ver mi perfil](https://www.linkedin.com/in/fernando-omar-heredia/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎯 Objetivo profesional
+
+Busco oportunidades como Analista de Datos, aplicando mi experiencia en manufactura e industrialización junto a nuevas habilidades en análisis de datos.
+
+---
+
+## 🛠️ Stack técnico
+
+•	Lenguaje y Gestión de Entorno: Python | MiniConda | Jupyter Notebook
+•	Procesamiento y Análisis de Datos: Pandas | NumPy 
+•	Visualización de Datos: Matplotlib | Seaborn | Visualización integrada de Pandas
+•	Almacenamiento e Integración: SQLite | Pickle
+•	Metodología y Comunicación de Negocio: Metodología de Discovery | PPT | Power BI
+
+---
+
+## 📊 Proyectos destacados
+
+- **Análisis de proceso de estampado**: identificación de drivers de scrap (r=0.68 con desgaste de herramienta)
+- ...
