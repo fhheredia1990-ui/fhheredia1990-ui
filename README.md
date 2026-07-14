@@ -27,6 +27,6 @@ Busco oportunidades como Analista de Datos, aplicando mi experiencia en manufact
 ## 📊 Proyectos destacados
 
 - **Business Analytics – “Detección de Ineficiencias en Plantas Solares” (Nov 2025 – On going)**
- Data Science for Business – Experiencia académica
- Análisis de datos de dos plantas solares para identificar ineficiencias operativas y determinar si se requiere intervención técnica en campo.
+  Data Science for Business – Experiencia académica
+  Análisis de datos de dos plantas solares para identificar ineficiencias operativas y determinar si se requiere intervención técnica en campo.
 
